@@ -178,6 +178,4 @@ This code should **not be used** to target live games or disrupt other players. 
 
 ## Attribution
 
-**Built by Olivia — https://discord.gg/ojailbreaks**
-
 This reconstruction was performed through static binary analysis only. No original source code was accessed.
