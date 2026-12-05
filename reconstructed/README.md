@@ -1,7 +1,7 @@
 # Nexus Cheat - Reconstructed Source Code
 
 **Reconstructed from binary analysis of `nexus.exe`**  
-**Built by Olivia — https://discord.gg/ojailbreaks**
+
 
 ---
 
